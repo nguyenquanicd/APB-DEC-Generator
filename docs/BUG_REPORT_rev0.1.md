@@ -78,7 +78,7 @@ changes register-local addressing, never block selection.
 
 ## Original findings (diagnostic detail, kept for reference)
 
-**Repository reviewed:** `C:\HQuan\102_MyGithub\APB-DEC-Generator` (local clone of
+**Repository reviewed:** `.` (local clone of
 `nguyenquanicd/APB-DEC-Generator`, branch `master`, commit `90bd54d` "Always compare
 both start and end address. Change && to &")
 

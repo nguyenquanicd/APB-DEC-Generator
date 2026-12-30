@@ -5,7 +5,7 @@ import re
 import subprocess
 import sys
 
-ROOT = r"C:\HQuan\102_MyGithub\APB-DEC-Generator"
+ROOT = r"."
 sys.path.insert(0, os.path.join(ROOT, 'tests'))
 sys.path.insert(0, os.path.join(ROOT, 'examples'))
 sys.path.insert(0, os.path.join(ROOT, 'src'))

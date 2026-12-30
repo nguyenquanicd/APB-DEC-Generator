@@ -91,4 +91,4 @@ of cycles), an **APB protocol checker on the requester bus and on every slave bu
 through `$fatal`.
 
 Needs Icarus Verilog for the simulations; Verilator, MinGW g++ and (Windows) the
-`C:\yosyshq\share\verilator` junction for the RTL coverage (see `tests/run_cov.sh`).
+`yosyshq/share/verilator` junction for the RTL coverage (see `tests/run_cov.sh`).

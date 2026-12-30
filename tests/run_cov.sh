@@ -3,20 +3,20 @@
 # Usage: sh tests/run_cov.sh <workbook.xlsx> <tag>
 # Output: tests/cov_work/<tag>/coverage.dat; report with tests/cov_report.py
 # Needs (Windows): OSS CAD Suite (verilator_bin.exe), MinGW g++ (MSYS2 ucrt64) and a junction
-# C:\yosyshq\share\verilator -> <OSS CAD>\share\verilator (the suite looks for its library there).
+# yosyshq/share/verilator -> <OSS CAD>\share\verilator (the suite looks for its library there).
 # make is not used (its temporary files fail in this environment): g++ compiles the objects.
 # Paths can be set with OSS_CAD_POSIX, MSYS_UCRT_POSIX, VERILATOR_ROOT_WIN and PYTHON.
 XLSX=${1:?workbook}
 TAG=${2:?tag}
 OSS_P=${OSS_CAD_POSIX:-/c/Tools/oss-cad-suite}
-GCC_P=${MSYS_UCRT_POSIX:-/c/Users/PC/Tools/msys64/ucrt64}
+GCC_P=${MSYS_UCRT_POSIX:-tools/msys64/ucrt64}
 PY=${PYTHON:-python}
 HERE=$(cd "$(dirname "$0")" && pwd)
 ROOT=$(cd "$HERE/.." && pwd)
 WORK=${COV_WORK:-$HERE/cov_work}/$TAG
 PATH="$GCC_P/bin:$OSS_P/bin:$PATH"
 export PATH
-VERILATOR_ROOT=${VERILATOR_ROOT_WIN:-'C:\Tools\oss-cad-suite\share\verilator'}
+VERILATOR_ROOT=${VERILATOR_ROOT_WIN:-'tools/oss-cad-suite/share/verilator'}
 export VERILATOR_ROOT
 INC=$OSS_P/share/verilator/include
 mkdir -p "$WORK" || exit 1

@@ -127,7 +127,7 @@ The user answered "TBD" to the question about the real applications (2026-11-05)
 6. The profile is APB4: PADDR, PPROT, PSEL, PENABLE, PWRITE, PWDATA, PSTRB, PREADY, PRDATA and PSLVERR. No signal of APB5 is present.
 7. A conflict is resolved by an explicit product decision in section 20.
 
-**Naming rule:** the default naming rule of the skill vlsit-rtl-generator, section 2 of VLSIT_RTL_Design_Rule.md v2, path `C:\Users\PC\.claude\skills\vlsit-asic-ip-microspec\reference\templates\VLSIT_RTL_Design_Rule.md` (copy of the rule file of the skill vlsit-rtl-generator), version v2, chosen by the user on 2026-11-05 (rule R-026). Where the rule requires a spelled-out word (NAM-08), the name uses it: the pin typed as `i_unmap_err_en` is named `i_unmapped_err_en` because "unmapped" is not in the abbreviation table.
+**Naming rule:** the default naming rule of the skill vlsit-rtl-generator, section 2 of VLSIT_RTL_Design_Rule.md v2, path `tools/.claude/skills/vlsit-asic-ip-microspec/reference/templates/VLSIT_RTL_Design_Rule.md` (copy of the rule file of the skill vlsit-rtl-generator), version v2, chosen by the user on 2026-11-05 (rule R-026). Where the rule requires a spelled-out word (NAM-08), the name uses it: the pin typed as `i_unmap_err_en` is named `i_unmapped_err_en` because "unmapped" is not in the abbreviation table.
 
 ### 2.3 Compliance declaration
 
